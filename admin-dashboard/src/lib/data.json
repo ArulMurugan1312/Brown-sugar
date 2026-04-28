@@ -1,0 +1,115 @@
+{
+    "categories": [
+        {
+            "id": "organic",
+            "name": "Organic Brown Sugar",
+            "image": "/organic-brown-sugar.png"
+        },
+        {
+            "id": "liquid",
+            "name": "Liquid Brown Sugar",
+            "image": "/liquid-brown-sugar.png"
+        },
+        {
+            "id": "cubes",
+            "name": "Sugar Cubes",
+            "image": "/brown-sugar-cubes.png"
+        },
+        {
+            "id": "gifts",
+            "name": "Gift Sets",
+            "image": "/brown-sugar-gift-set.png"
+        }
+    ],
+    "products": [
+        {
+            "id": "1",
+            "name": "Premium Brown Sugar Cube",
+            "price": 450,
+            "size": "500g",
+            "image": "/brown-sugar-cubes.png",
+            "categoryId": "cubes",
+            "description": "Experience the rich, deep flavor of our premium organic Brown Sugar. Sourced from traditional farms, unrefined and packed with natural minerals. Perfect for tea, coffee, and baking.",
+            "rating": 4.8,
+            "reviews": 128
+        },
+        {
+            "id": "2",
+            "name": "Liquid Brown Sugar",
+            "price": 320,
+            "size": "250ml",
+            "image": "/liquid-brown-sugar.png",
+            "categoryId": "liquid",
+            "description": "Pure liquid brown sugar, perfect for dissolving in cold drinks or drizzling over desserts.",
+            "rating": 4.7,
+            "reviews": 85
+        },
+        {
+            "id": "4",
+            "name": "Gift Box Set",
+            "price": 1200,
+            "size": "1kg",
+            "image": "/brown-sugar-gift-set.png",
+            "categoryId": "gifts",
+            "description": "A beautiful gift set containing a variety of our best brown sugar products.",
+            "rating": 5,
+            "reviews": 45
+        },
+        {
+            "id": "5",
+            "name": "Raw Brown Sugar",
+            "price": 200,
+            "size": "500g",
+            "image": "/organic-brown-sugar.png",
+            "categoryId": "organic",
+            "description": "Unprocessed raw brown sugar with a strong molasses flavor.",
+            "rating": 4.6,
+            "reviews": 60
+        },
+        {
+            "id": "8",
+            "name": "Bulk Pack",
+            "price": 2500,
+            "size": "5kg",
+            "image": "/organic-brown-sugar.png",
+            "categoryId": "organic",
+            "description": "Economical bulk pack for heavy users and bakers.",
+            "rating": 4.9,
+            "reviews": 15
+        }
+    ],
+    "orders": [
+        {
+            "id": "ORD-1770222768604",
+            "customer": "Guest User",
+            "items": "2x Rose Brown Sugar (400g)",
+            "total": 550,
+            "status": "Pending",
+            "date": "4/2/2026"
+        },
+        {
+            "id": "ORD-1770222800707",
+            "customer": "Guest User",
+            "items": "1x Gift Box Set (250g)",
+            "total": 1250,
+            "status": "Pending",
+            "date": "4/2/2026"
+        },
+        {
+            "id": "ORD-1770270157919",
+            "customer": "Guest User",
+            "items": "2x Bulk Pack (5kg)",
+            "total": 5050,
+            "status": "Pending",
+            "date": "5/2/2026"
+        },
+        {
+            "id": "ORD-1770617585165",
+            "customer": "Guest User",
+            "items": "1x Bulk Pack (5kg)",
+            "total": 2550,
+            "status": "Pending",
+            "date": "9/2/2026"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "name": "MATHULLYAM - Premium Brown Sugar",
+    "short_name": "MATHULLYAM",
+    "description": "Premium Organic Brown Sugar Retail App",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#FCFAF6",
+    "theme_color": "#4A3728",
+    "icons": [
+        {
+            "src": "/icon.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/icon.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

@@ -1,0 +1,116 @@
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: var(--spacing-md);
+    padding-bottom: 100px;
+}
+
+.title {
+    color: var(--primary);
+    margin-bottom: var(--spacing-lg);
+}
+
+.cartList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+}
+
+.cartItem {
+    display: flex;
+    gap: var(--spacing-md);
+    background: white;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    position: relative;
+}
+
+.imageWrapper {
+    width: 80px;
+    height: 80px;
+    position: relative;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.image {
+    object-fit: cover;
+}
+
+.itemDetails {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.itemDetails h3 {
+    font-size: 1rem;
+    color: var(--text-main);
+}
+
+.size {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+.priceRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.price {
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.removeButton {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    color: var(--text-muted);
+}
+
+.removeButton:hover {
+    color: var(--error);
+}
+
+.summary {
+    background: white;
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-sm);
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.total {
+    margin-top: var(--spacing-md);
+    padding-top: var(--spacing-md);
+    border-top: 1px dashed #ddd;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.checkoutButton {
+    width: 100%;
+    padding: 16px;
+    background: var(--primary);
+    color: white;
+    border-radius: var(--radius-full);
+    font-weight: 600;
+    margin-top: var(--spacing-lg);
+    box-shadow: 0 4px 12px rgba(74, 55, 40, 0.2);
+}

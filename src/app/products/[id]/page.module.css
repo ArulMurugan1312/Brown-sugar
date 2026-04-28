@@ -1,0 +1,141 @@
+.container {
+    padding-bottom: 100px;
+    /* Space for fixed bottom buttons */
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.gallery {
+    background: #f5f5f5;
+}
+
+.info {
+    padding: var(--spacing-lg) var(--spacing-md);
+    background: white;
+    border-top-left-radius: var(--radius-lg);
+    border-top-right-radius: var(--radius-lg);
+    margin-top: -24px;
+    position: relative;
+    z-index: 10;
+}
+
+.header {
+    margin-bottom: var(--spacing-lg);
+}
+
+.title {
+    font-size: 1.75rem;
+    color: var(--primary);
+    margin-bottom: var(--spacing-xs);
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: var(--spacing-sm);
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+.price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.section {
+    margin-bottom: var(--spacing-lg);
+}
+
+.section h3 {
+    font-size: 1rem;
+    margin-bottom: var(--spacing-sm);
+    color: var(--text-main);
+}
+
+.chips {
+    display: flex;
+    gap: 12px;
+}
+
+.chip {
+    padding: 8px 16px;
+    border-radius: var(--radius-full);
+    border: 1px solid #ddd;
+    background: white;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+.chip.activeChip {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.description p {
+    line-height: 1.6;
+    color: var(--text-muted);
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+    padding: var(--spacing-lg) 0;
+    border-top: 1px solid #eee;
+    margin-top: var(--spacing-lg);
+}
+
+.feature {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--text-main);
+}
+
+.actions {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: var(--spacing-md);
+    background: white;
+    display: flex;
+    gap: var(--spacing-md);
+    border-top: 1px solid #eee;
+    z-index: 100;
+}
+
+.addToCart,
+.buyNow {
+    flex: 1;
+    padding: 16px;
+    border-radius: var(--radius-full);
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.addToCart {
+    background: white;
+    border: 1px solid var(--primary);
+    color: var(--primary);
+}
+
+.buyNow {
+    background: var(--primary);
+    color: white;
+    box-shadow: 0 4px 12px rgba(74, 55, 40, 0.3);
+}
+
+@media (min-width: 768px) {
+    .actions {
+        display: flex;
+        /* Hide sticky actions on desktop, real layout would move them sidebar */
+        /* But for this UI demo, I'll update it to be inline if needed, or just let it float */
+    }
+}
